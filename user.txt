@@ -1,0 +1,5 @@
+Name=raju
+Username=rajugoud
+Password=raju@12345
+Email=rajubondugula182002@gmail.com
+--------------------

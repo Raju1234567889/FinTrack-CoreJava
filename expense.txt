@@ -1,0 +1,10 @@
+Category=water bill
+Amount=259.0
+Date=03-06-2026
+Description=water bill june month
+--------------------
+Category=electricity bill
+Amount=117.0
+Date=04-06-2026
+Description=june month ebill
+--------------------
